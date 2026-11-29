@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-28T11:21:53.514Z",
+  "generatedAt": "2026-11-29T11:30:04.463Z",
   "items": [
     {
-      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
       "source": "The Verge",
-      "publishedAt": "2026-11-27T14:00:00.000Z",
-      "summary": "Widgets, your way. | Photo: Allison Johnson / The Verge\t\n\nAside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus.\nWhat I need is a widget. It needs to tell me real-ti",
+      "publishedAt": "2026-11-28T18:54:58.000Z",
+      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and bui",
       "importance": "alta"
     }
   ]
