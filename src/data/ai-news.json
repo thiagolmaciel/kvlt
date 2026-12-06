@@ -1,53 +1,29 @@
 {
-  "generatedAt": "2026-12-05T11:30:21.988Z",
+  "generatedAt": "2026-12-06T11:24:06.566Z",
   "items": [
     {
-      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-04T22:52:03.000Z",
-      "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
-      "importance": "media"
-    },
-    {
-      "title": "Ars Live: How to make sure AI benefits society",
-      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-04T19:48:39.000Z",
-      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-      "importance": "media"
-    },
-    {
-      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
       "source": "The Verge",
-      "publishedAt": "2026-12-04T18:45:03.000Z",
-      "summary": "President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September. | Photo: Getty Images\t\n\nPresident Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now.",
-      "importance": "alta"
-    },
-    {
-      "title": "Robot dogs and drones win DARPA's disaster triage challenge",
-      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-04T17:37:42.000Z",
-      "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
+      "publishedAt": "2026-12-05T22:46:47.000Z",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have",
       "importance": "baixa"
     },
     {
-      "title": "DoorDash systems were hacked using ‘automated AI tools’",
-      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
       "source": "The Verge",
-      "publishedAt": "2026-12-04T13:57:34.000Z",
-      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems u",
+      "publishedAt": "2026-12-05T19:49:32.000Z",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptograph",
       "importance": "alta"
     },
     {
-      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
       "source": "The Verge",
-      "publishedAt": "2026-12-04T12:00:00.000Z",
-      "summary": "Bo Moore, the author of this story, accurately depicted in his living room — from a camera angle where no real camera exists. | Image by Bo Moore / The Verge\t\n\nAI-generated video isn't real. But how would you feel about ",
-      "importance": "baixa"
+      "publishedAt": "2026-12-05T15:00:00.000Z",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots an",
+      "importance": "media"
     }
   ]
 }
