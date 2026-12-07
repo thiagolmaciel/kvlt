@@ -1,28 +1,20 @@
 {
-  "generatedAt": "2026-12-06T11:24:06.566Z",
+  "generatedAt": "2026-12-07T12:40:48.588Z",
   "items": [
     {
-      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
       "source": "The Verge",
-      "publishedAt": "2026-12-05T22:46:47.000Z",
-      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have",
-      "importance": "baixa"
-    },
-    {
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "source": "The Verge",
-      "publishedAt": "2026-12-05T19:49:32.000Z",
-      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptograph",
+      "publishedAt": "2026-12-06T19:11:59.000Z",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of t",
       "importance": "alta"
     },
     {
-      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "title": "YouTube is demonetizing AI music",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
       "source": "The Verge",
-      "publishedAt": "2026-12-05T15:00:00.000Z",
-      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots an",
+      "publishedAt": "2026-12-06T16:21:15.000Z",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools",
       "importance": "media"
     }
   ]
