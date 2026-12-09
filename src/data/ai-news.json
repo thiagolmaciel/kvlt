@@ -1,52 +1,92 @@
 {
-  "generatedAt": "2026-12-08T13:57:06.562Z",
+  "generatedAt": "2026-12-09T15:56:57.967Z",
   "items": [
     {
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-07T18:28:21.000Z",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets be",
-      "importance": "alta"
-    },
-    {
-      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
       "source": "The Verge",
-      "publishedAt": "2026-12-07T18:26:12.000Z",
-      "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and",
+      "publishedAt": "2026-12-08T21:31:00.000Z",
+      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent adva",
       "importance": "alta"
     },
     {
-      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
-      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
       "source": "Ars Technica",
-      "publishedAt": "2026-12-07T17:52:54.000Z",
-      "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+      "publishedAt": "2026-12-08T19:44:47.000Z",
+      "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+      "importance": "alta"
+    },
+    {
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "source": "The Verge",
+      "publishedAt": "2026-12-08T19:40:46.000Z",
+      "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated in",
+      "importance": "alta"
+    },
+    {
+      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "source": "The Verge",
+      "publishedAt": "2026-12-08T18:21:20.000Z",
+      "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift l",
       "importance": "media"
     },
     {
-      "title": "Ars Live: How to make sure AI benefits society",
+      "title": "Canva’s new AI agent can design across its entire platform",
+      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "source": "The Verge",
+      "publishedAt": "2026-12-08T18:00:00.000Z",
+      "summary": "Cora can reference templates from across Canva to generate a design. | Image: Canva\t\n\nCanva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to c",
+      "importance": "media"
+    },
+    {
+      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+      "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+      "source": "The Verge",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "summary": "Google worked with creators to create custom styles you can use with Gemini and Nano Banana 3.\t\n\nGoogle is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini",
+      "importance": "alta"
+    },
+    {
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hu",
+      "importance": "media"
+    },
+    {
+      "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+      "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+      "source": "The Verge",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "summary": "The Ear Note’s headphones and case are equally important. | Image: Nothing\t\n\nThe AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta",
+      "importance": "baixa"
+    },
+    {
+      "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
       "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
       "source": "Ars Technica",
-      "publishedAt": "2026-12-07T16:00:39.000Z",
+      "publishedAt": "2026-12-08T14:30:39.000Z",
       "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
       "importance": "baixa"
     },
     {
-      "title": "Welcome to the age of AI paranoia",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "title": "The Verge’s 2026 in review",
+      "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
       "source": "The Verge",
-      "publishedAt": "2026-12-07T12:30:00.000Z",
-      "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when th",
+      "publishedAt": "2026-12-08T13:35:49.000Z",
+      "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve str",
       "importance": "baixa"
     },
     {
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-07T11:21:08.000Z",
-      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he to",
+      "title": "New York Times sues SpaceX over Grok copyright infringement",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "source": "The Verge",
+      "publishedAt": "2026-12-08T11:35:34.000Z",
+      "summary": "Elon Musk in Washington, DC, on September 29, 2026. | Photo: AFP / Getty Images\t\n\nThe New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train",
       "importance": "media"
     }
   ]
