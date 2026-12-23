@@ -1,68 +1,44 @@
 {
-  "generatedAt": "2026-12-22T09:51:11.634Z",
+  "generatedAt": "2026-12-23T09:34:14.671Z",
   "items": [
     {
-      "title": "Nvidia scandal propels Congress to crack down on chip exports",
-      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
       "source": "The Verge",
-      "publishedAt": "2026-12-21T23:05:26.000Z",
-      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.\nThe House voted 331-0 on Monday",
+      "publishedAt": "2026-12-22T22:54:35.000Z",
+      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Jo",
       "importance": "alta"
     },
     {
-      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-21T21:44:38.000Z",
-      "summary": "Developers are turning free data export into shareable cards.",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "source": "The Verge",
+      "publishedAt": "2026-12-22T19:43:10.000Z",
+      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner ",
+      "importance": "alta"
+    },
+    {
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "source": "The Verge",
+      "publishedAt": "2026-12-22T13:27:18.000Z",
+      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spot",
       "importance": "media"
     },
     {
-      "title": "When AI can outthink us, what still makes humans special?",
-      "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-21T21:08:03.000Z",
-      "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+      "title": "Meta Muses can now talk to each other",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "source": "The Verge",
+      "publishedAt": "2026-12-22T10:41:22.000Z",
+      "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleag",
       "importance": "media"
     },
     {
-      "title": "Why biologists sense an AI reckoning ahead",
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "title": "AI in science: 5 existential questions, answered",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
       "source": "MIT Technology Review",
-      "publishedAt": "2026-12-21T19:26:41.000Z",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hy",
-      "importance": "alta"
-    },
-    {
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "source": "The Verge",
-      "publishedAt": "2026-12-21T19:00:00.000Z",
-      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was",
-      "importance": "alta"
-    },
-    {
-      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "source": "The Verge",
-      "publishedAt": "2026-12-21T15:00:00.000Z",
-      "summary": "This interview has been lightly edited by length and clarity. \nGreg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of ",
-      "importance": "baixa"
-    },
-    {
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "source": "The Verge",
-      "publishedAt": "2026-12-21T14:00:00.000Z",
-      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon sh",
-      "importance": "media"
-    },
-    {
-      "title": "When we look at AI all we see is ourselves",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "source": "The Verge",
-      "publishedAt": "2026-12-21T12:00:00.000Z",
-      "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, ",
+      "publishedAt": "2026-12-22T10:00:00.000Z",
+      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Ba",
       "importance": "baixa"
     }
   ]
