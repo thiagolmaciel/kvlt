@@ -1,44 +1,76 @@
 {
-  "generatedAt": "2026-12-23T09:34:14.671Z",
+  "generatedAt": "2026-12-24T09:50:46.989Z",
   "items": [
     {
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "source": "The Verge",
-      "publishedAt": "2026-12-22T22:54:35.000Z",
-      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Jo",
-      "importance": "alta"
-    },
-    {
-      "title": "Mathematicians challenge OpenAI to show its receipts",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "source": "The Verge",
-      "publishedAt": "2026-12-22T19:43:10.000Z",
-      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner ",
-      "importance": "alta"
-    },
-    {
-      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "source": "The Verge",
-      "publishedAt": "2026-12-22T13:27:18.000Z",
-      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spot",
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "source": "Ars Technica",
+      "publishedAt": "2026-12-23T18:30:32.000Z",
+      "summary": "Without good prompts, AI writes too many words too quickly.",
       "importance": "media"
     },
     {
-      "title": "Meta Muses can now talk to each other",
-      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-      "source": "The Verge",
-      "publishedAt": "2026-12-22T10:41:22.000Z",
-      "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleag",
-      "importance": "media"
-    },
-    {
-      "title": "AI in science: 5 existential questions, answered",
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "title": "See the data behind our investigation of deaths at the border",
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
       "source": "MIT Technology Review",
-      "publishedAt": "2026-12-22T10:00:00.000Z",
-      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Ba",
+      "publishedAt": "2026-12-23T17:00:00.000Z",
+      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data",
+      "importance": "media"
+    },
+    {
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-23T17:00:00.000Z",
+      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.  Ramírez knew his son Edson had",
+      "importance": "baixa"
+    },
+    {
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "source": "The Verge",
+      "publishedAt": "2026-12-23T16:07:21.000Z",
+      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety resear",
+      "importance": "alta"
+    },
+    {
+      "title": "Claude is refusing to do a ton of math now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "source": "The Verge",
+      "publishedAt": "2026-12-23T15:13:22.000Z",
+      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throt",
+      "importance": "alta"
+    },
+    {
+      "title": "Friend’s AI pendant is now $999 per month",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "source": "The Verge",
+      "publishedAt": "2026-12-23T14:03:21.000Z",
+      "summary": "Who can put a price on friendship? | Image: Friend\t\n\nAI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC su",
+      "importance": "media"
+    },
+    {
+      "title": "Meta is glasslighting me on smart glasses privacy",
+      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "source": "The Verge",
+      "publishedAt": "2026-12-23T12:30:00.000Z",
+      "summary": "This probably isn’t what Meta meant by facial blurring.\t\n\nLast month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature o",
+      "importance": "alta"
+    },
+    {
+      "title": "No human in the loop",
+      "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "source": "The Verge",
+      "publishedAt": "2026-12-23T12:00:00.000Z",
+      "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus\nImagine you are a newly enrolled elementary grade student at Alpha School, a school so a",
+      "importance": "baixa"
+    },
+    {
+      "title": "This $99 phone has a vibe-codable OS",
+      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "source": "The Verge",
+      "publishedAt": "2026-12-23T10:39:56.000Z",
+      "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to ",
       "importance": "baixa"
     }
   ]
