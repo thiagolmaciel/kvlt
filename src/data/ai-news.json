@@ -1,45 +1,45 @@
 {
-  "generatedAt": "2026-12-29T10:25:33.032Z",
+  "generatedAt": "2026-12-30T10:18:19.757Z",
   "items": [
     {
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
       "source": "The Verge",
-      "publishedAt": "2026-12-28T15:13:10.000Z",
-      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes ",
-      "importance": "alta"
-    },
-    {
-      "title": "2026 was the year that AI changed security forever",
-      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-28T13:00:38.000Z",
-      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
-      "importance": "alta"
-    },
-    {
-      "title": "I’m ready to hand my inbox over to AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "source": "The Verge",
-      "publishedAt": "2026-12-28T13:00:00.000Z",
-      "summary": "If we can’t abolish email, then let’s just leave it to the robots. | Image: Cath Virginia / The Verge\t\n\nI never want to look directly into my email inbox ever again. I delete the emails, then they come right back the nex",
+      "publishedAt": "2026-12-29T22:44:41.000Z",
+      "summary": "Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. | Photo: Bloomberg via Getty Images\t\n\nAlexandr Wang, Meta's 29-year-old AI chief, told a room of startu",
       "importance": "media"
     },
     {
-      "title": "The year AI broke our faith in the written world",
-      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
       "source": "The Verge",
-      "publishedAt": "2026-12-28T12:30:00.000Z",
-      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been c",
-      "importance": "media"
-    },
-    {
-      "title": "The AI race to where?",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "source": "The Verge",
-      "publishedAt": "2026-12-28T12:00:00.000Z",
-      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough.\nWe hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of ",
+      "publishedAt": "2026-12-29T13:57:14.000Z",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification",
       "importance": "baixa"
+    },
+    {
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "The Verge",
+      "publishedAt": "2026-12-29T13:00:00.000Z",
+      "summary": "Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge\t\n\nClaude's version of Google Docs makes perfect sense. \nIf you spend a lot of time with Claude at work, and I know people who do, then why not ",
+      "importance": "alta"
+    },
+    {
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "source": "The Verge",
+      "publishedAt": "2026-12-29T13:00:00.000Z",
+      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action.\nThe election was dominated by messaging about accountabil",
+      "importance": "media"
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "The Verge",
+      "publishedAt": "2026-12-29T11:11:29.000Z",
+      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The und",
+      "importance": "alta"
     }
   ]
 }
